@@ -1,0 +1,207 @@
+
+A02 – Step-by-Step Git, GIT, Github, and WebStorm Tutorial
+
+This tutorial is written for someone who is using Github and GIT for the first time.  
+Follow each step in order. Do not skip steps.
+
+You will:
+- Make a Github account  
+- Create a Repository called A02  
+- Install GIT  
+- Install WebStorm  
+- Clone the A02 Repository to your computer  
+- Make a change, Commit it, and Push it back to Github  
+- Learn the meaning of important words in the Glossary  
+
+Part 1 – Directions on Using WebStorm, GIT, and Github
+
+Step 0 – What You Need Before You Start
+1. A computer with internet access.
+2. An email address you can access.
+3. A web browser (Chrome, Firefox, Edge, or similar).
+
+Step 1 – Create Your Github Account
+1. Open your browser and go to: https://github.com
+2. Click Sign up.
+3. Type your email address and click Continue.
+4. Create a password and click Continue.
+5. Choose a username (many students use their UCID).
+6. Follow the instructions to verify your email.
+7. When you are done, sign in to Github.
+
+Step 2 – Create the A02 Repository on Github
+1. While signed in to Github, look at the top-right corner of the page.
+2. Click the + icon.
+3. Click New repository.
+4. In Repository name, type A02. Make sure the A is capital (exactly A02).
+5. Leave Owner as your account.
+6. Select Public (unless your instructor says to use Private).
+7. Check the box Add a README file.
+8. Leave other settings as default.
+9. Click Create repository.
+
+Now you have a Repository named A02.
+The URL looks like: https://github.com/yourUCID/A02  
+You will submit this link later.
+
+Step 3 – Install GIT
+1. Open your browser and go to: https://git-scm.com/downloads
+2. Click your operating system (Windows, macOS, or Linux).
+3. Download the installer.
+4. Open the downloaded file.
+5. Click Next through the setup screens and accept the default options.
+6. When the install finishes, open:
+   - On Windows: Command Prompt or PowerShell
+   - On macOS: Terminal
+7. Type: git --version
+8. Press Enter. If you see a version number, GIT is installed correctly.
+
+Step 4 – Set Your Name and Email in GIT
+1. In the same terminal window, type this (replace with your name):
+   git config --global user.name "Your Name"
+2. Press Enter.
+3. Type this (use the email you used for Github):
+   git config --global user.email "your_email@example.com"
+4. Press Enter.
+5. To check your settings, type:
+   git config --global --list
+
+Your name and email will be attached to each Commit you make.
+
+Step 5 – Install WebStorm
+1. Open your browser and go to: https://www.jetbrains.com/webstorm/download/
+2. Click Download for your operating system.
+3. Open the downloaded installer.
+4. Follow the setup steps and click Next until finished.
+5. Start WebStorm:
+   - On Windows: use the Start Menu.
+   - On macOS: open from Applications.
+6. If asked, log in or create a JetBrains account (you may have a student license).
+
+WebStorm is now ready to work with GIT and Github.
+
+Step 6 – Clone the A02 Repository into WebStorm
+You will now copy (Clone) the A02 Repository from Github to your computer.
+
+1. In your browser, go to your A02 Repository page on Github.
+2. Click the green Code button.
+3. Under HTTPS, copy the link. It will look like: https://github.com/yourUCID/A02.git
+4. Open WebStorm.
+5. On the Welcome screen, click Get from VCS (Version Control System).  
+   - If a project is already open, use File → New → Project from Version Control.
+6. In the URL box, paste the A02 Repository link you copied.
+7. Choose a folder on your computer where you want to store the project.
+8. Click Clone.
+9. Wait for WebStorm to finish.
+
+WebStorm has now cloned the Repository onto your computer.
+
+Step 7 – Open and Edit README.md in WebStorm
+1. Look at the left side of WebStorm in the Project view.
+2. Find and click the file named README.md.
+3. Double-click README.md to open it.
+4. Erase the old text if there is any.
+5. Paste this tutorial (what you are reading now) into README.md.
+6. Add your name, course, or any other information your teacher wants.
+7. Press Ctrl + S (Windows) or Cmd + S (macOS) to save.
+
+README.md is now changed on your computer, but not yet saved in GIT or on Github.
+
+Step 8 – Make a Commit in WebStorm
+A Commit saves a snapshot of your work into GIT.
+
+1. In WebStorm, look for the Git or Commit panel (often at the bottom or on the side).
+2. Click it to open the Commit panel.
+3. You should see README.md listed under unversioned or modified files.
+4. Make sure the check box next to README.md is checked.
+5. In the Commit message box, type a clear message, such as:
+   - Task: Create Repository
+   - Feature: added workflow for using github
+   - Fix: changed readme.md for definition of terms
+6. Click Commit.
+
+Your changes are now saved in a Commit in your local Repository, but they are not yet on the Remote Repository on Github.
+
+Step 9 – Push Your Commit to Github
+A Push sends your local Commits to the Remote Repository on Github.
+
+1. In WebStorm, go to the top menu and click Git.
+2. Click Push.
+3. A window will show your recent Commit.
+4. Click Push again to confirm.
+5. Wait until WebStorm says the Push is complete.
+6. Go back to your browser and refresh your A02 Repository page on Github.
+7. You should now see your updated README.md on Github.
+
+Step 10 – Pull and Fetch Changes (Basic Idea)
+These steps are important if someone else edits the Repository, or if you edit files directly on Github.
+
+- Fetch: check for new Commits on the Remote but do not change your files yet.
+- Pull: get new Commits from the Remote and automatically merge them into your local Repository.
+
+To Fetch in WebStorm:
+1. Click Git in the top menu.
+2. Click Fetch.
+3. WebStorm contacts the Remote Repository and gets information about new Commits.
+
+To Pull in WebStorm:
+1. Click Git in the top menu.
+2. Click Pull.
+3. Confirm the source (usually origin/main).
+4. Click Pull.
+5. Your local files will update with any changes from Github.
+
+Step 11 – Using a Branch and Merge (Simple Overview)
+A Branch lets you try new ideas without breaking the main project.
+
+1. In WebStorm, click the Git branch button (bottom-right or top bar).
+2. Choose New Branch.
+3. Type a name like readme-edits.
+4. Click Create.
+5. Make small edits to README.md.
+6. Commit your changes on this Branch.
+7. When you are happy with your changes, switch back to the main Branch (for example main).
+8. Use the Git or branches menu to Merge the readme-edits Branch into main.
+
+If both Branches change the same lines in a file, you may get a Merge Conflict:
+- WebStorm will show the conflicting lines.
+- You choose which version to keep (or combine them).
+- After fixing the file, you make another Commit to complete the Merge.
+
+Step 12 – Submit Your A02 Repository Link
+1. Go to your A02 Repository on Github in your browser.
+2. Click in the address bar and copy the link. It should look like:
+   - https://github.com/yourUCID/A02
+3. Open Canvas for your course.
+4. Paste this link into the A02 assignment submission area.
+5. Submit according to your instructor’s directions.
+
+Part 2 – Glossary
+
+Below is a glossary of important words.
+
+- Branch – A separate line of development in a Repository so you can work on changes without affecting the main code until you are ready.
+- Clone – The action of copying a Remote Repository from Github to your own computer using GIT.
+- Commit – A saved snapshot of changes in GIT, usually with a message explaining what you did.
+- Fetch – A GIT command that gets new information about Commits from the Remote Repository but does not change your working files yet.
+- GIT – A version control system that tracks changes in your files and lets many people work on the same project safely.
+- Github – A website that stores GIT Repository data online and adds tools for sharing, collaboration, and viewing code.
+- Merge – The process of combining changes from one Branch into another inside a Repository.
+- Merge Conflict – A problem that happens during a Merge when two Commits change the same part of a file in different ways, and GIT needs you to decide which change to keep.
+- Push – A GIT command that sends your local Commits from your computer to the Remote Repository on Github.
+- Pull – A GIT command that gets new Commits from the Remote and merges them into your current Branch on your computer.
+- Remote – A Repository stored on another computer or server (for example on Github) that your local Repository can connect to.
+- Repository – A project folder managed by GIT that stores your files, Commit history, and Branch information, both locally and on Github.
+
+Example Commit Messages
+Use short but clear messages when you make a Commit:
+- Task: Create Repository
+- Feature: added workflow for using github
+- Fix: changed readme.md for definition of terms
+
+References
+1. Git SCM. “Downloads.” Retrieved from https://git-scm.com/downloads  
+2. Git SCM. “Pro Git Book.” Retrieved from https://git-scm.com/book/en/v2  
+3. GitHub Docs. “Getting started with GitHub.” Retrieved from https://docs.github.com/en/get-started  
+4. JetBrains. “WebStorm: Download and Installation.” Retrieved from https://www.jetbrains.com/webstorm/download/
+
